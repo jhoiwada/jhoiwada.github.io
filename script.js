@@ -87,6 +87,25 @@ const PROJECTS = [
       solusi: 'Desain Figma-first kemudian diimplementasi dengan PHP + MySQL + Tailwind CSS, sistem matchmaking berbasis lokasi dan level permainan.',
       hasil: 'Platform booking venue olahraga online siap pakai dengan antarmuka responsif di mobile dan desktop.'
     }
+  },
+  {
+    id: 'peoplehub',
+    year: '2025',
+    name: 'PeopleHub',
+    subtitle: 'Sistem HRIS & Employee Self-Service Berbasis Web',
+    role: 'Fullstack Developer & System Designer',
+    stack: ['Laravel 11', 'PHP 8.3', 'React 18', 'TypeScript', 'Inertia.js', 'PostgreSQL', 'Tailwind CSS'],
+    result: '25 modul HR · 50 tabel · 5 level RBAC · payroll PPh 21 TER + BPJS',
+    thumb: 'asset/images/peoplehub.svg',
+    desc: 'Platform HRIS all-in-one yang menyatukan HR Admin Portal dan Employee Self-Service (ESS) dalam satu sumber data terpusat. Mencakup 25 modul domain (rekrutmen hingga offboarding), kalkulator payroll PPh 21 TER + BPJS, RBAC 5 peran, proteksi data PII, dan audit log ekspor CSV. Dibangun dengan Laravel 11 + Inertia.js + React 18 + TypeScript, siap deploy di server produksi Linux/Apache.',
+    github: 'https://github.com/jhoiwada',
+    demo: 'http://maganglink.malaysiawest.cloudapp.azure.com:8000/',
+    star: {
+      situasi: 'Proses HR di banyak perusahaan Indonesia masih tersebar di spreadsheet, chat, dan berkas manual — absensi, cuti, lembur, gaji, dan klaim dikelola terpisah, membuat tim HR kewalahan dan data rawan inkonsistensi.',
+      tantangan: 'Membangun sistem HRIS end-to-end yang memenuhi regulasi Indonesia (UU Ketenagakerjaan, PPh 21 TER, BPJS, UU PDP) dengan RBAC 5 peran, proteksi PII, dan audit trail, dalam satu platform kohesif yang mudah digunakan tim HR maupun karyawan.',
+      solusi: 'Merancang 25 modul domain dan 50 migrasi tabel, mengimplementasikan kalkulator payroll PPh 21 TER + BPJS otomatis, impor CSV massal, 5 level RBAC via Spatie Permission, proteksi PII + blind index, serta UI responsif dark/light dengan React + Inertia.js.',
+      hasil: 'Platform HRIS fungsional mencakup 25 modul HR, 50 tabel terintegrasi, dan 5 level akses — dari rekrutmen hingga offboarding — dengan kalkulasi payroll, approval terpadu, dan audit log yang dapat diekspor CSV. Berjalan di server VM produksi.'
+    }
   }
 ];
 
