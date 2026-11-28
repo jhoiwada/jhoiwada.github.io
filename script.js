@@ -96,7 +96,7 @@ const PROJECTS = [
     role: 'Fullstack Developer & System Designer',
     stack: ['Laravel 11', 'PHP 8.3', 'React 18', 'TypeScript', 'Inertia.js', 'PostgreSQL', 'Tailwind CSS'],
     result: '25 modul HR · 50 tabel · 5 level RBAC · payroll PPh 21 TER + BPJS',
-    thumb: 'asset/images/peoplehub.svg',
+    thumb: 'asset/images/peoplehub.jpg',
     desc: 'Platform HRIS all-in-one yang menyatukan HR Admin Portal dan Employee Self-Service (ESS) dalam satu sumber data terpusat. Mencakup 25 modul domain (rekrutmen hingga offboarding), kalkulator payroll PPh 21 TER + BPJS, RBAC 5 peran, proteksi data PII, dan audit log ekspor CSV. Dibangun dengan Laravel 11 + Inertia.js + React 18 + TypeScript, siap deploy di server produksi Linux/Apache.',
     github: 'https://github.com/jhoiwada',
     demo: 'http://maganglink.malaysiawest.cloudapp.azure.com:8000/',
