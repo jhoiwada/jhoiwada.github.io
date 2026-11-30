@@ -106,6 +106,25 @@ const PROJECTS = [
       solusi: 'Merancang 25 modul domain dan 50 migrasi tabel, mengimplementasikan kalkulator payroll PPh 21 TER + BPJS otomatis, impor CSV massal, 5 level RBAC via Spatie Permission, proteksi PII + blind index, serta UI responsif dark/light dengan React + Inertia.js.',
       hasil: 'Platform HRIS fungsional mencakup 25 modul HR, 50 tabel terintegrasi, dan 5 level akses — dari rekrutmen hingga offboarding — dengan kalkulasi payroll, approval terpadu, dan audit log yang dapat diekspor CSV. Berjalan di server VM produksi.'
     }
+  },
+  {
+    id: 'nld-wms',
+    year: '2025',
+    name: 'NLD Logistics WMS',
+    subtitle: 'Sistem Manajemen Gudang Enterprise Multi-DC',
+    role: 'Full-Stack Developer',
+    stack: ['Next.js', 'TypeScript', 'Prisma ORM 6', 'PostgreSQL', 'Supabase', 'Vitest', 'Tailwind CSS'],
+    result: '234/234 tes lulus · 0 negative stock · ~32ms latency · deploy Vercel + Supabase SG',
+    thumb: 'asset/images/nld-wms.svg',
+    desc: 'Sistem Manajemen Pergudangan (WMS) tingkat enterprise untuk 2 Pusat Distribusi (DC Pulogadung & DC MM2100 Cikarang) di industri FMCG. Dibangun mandiri end-to-end dengan 18 modul operasional, inventory ledger ACID, algoritma FEFO multi-batch, denah gudang 2D interaktif, barcode scanner kamera browser, dan 234 tes Vitest lulus 100%.',
+    github: 'https://github.com/jhoiwada',
+    demo: 'https://wms-nusantara.vercel.app/',
+    star: {
+      situasi: 'Industri distribusi FMCG multi-gudang menghadapi masalah kritis: race condition yang menyebabkan saldo stok negatif, kerugian akibat barang kedaluwarsa karena tidak ada alokasi FEFO, manipulasi data opname, dan ketiadaan jejak audit akuntabel.',
+      tantangan: 'Merancang dan men-deploy WMS enterprise secara mandiri end-to-end — mengintegrasikan 18 modul operasional, menjamin integritas transaksi ACID, mengotomatisasi seleksi batch FEFO, dan menerapkan keamanan standar produksi untuk 2 Pusat Distribusi.',
+      solusi: 'Inventory ledger append-only dengan transaksi ACID + row-level locking (Prisma + PostgreSQL), mesin alokasi FEFO multi-batch otomatis, 4-Eyes Approval + blind count opname, RBAC 4 peran dengan audit trail IP/User-Agent, barcode scanner kamera browser, dan Vercel Cron self-healing harian.',
+      hasil: 'Zero negative stock — 100% konsistensi transaksi stok. Alokasi FEFO berjalan otomatis tanpa intervensi manual. Deploy di Vercel + Supabase Singapore dengan latensi ~32ms. 234/234 tes Vitest lulus, 0 error tsc dan ESLint.'
+    }
   }
 ];
 
