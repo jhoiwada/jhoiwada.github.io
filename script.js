@@ -115,7 +115,7 @@ const PROJECTS = [
     role: 'Full-Stack Developer',
     stack: ['Next.js', 'TypeScript', 'Prisma ORM 6', 'PostgreSQL', 'Supabase', 'Vitest', 'Tailwind CSS'],
     result: '234/234 tes lulus · 0 negative stock · ~32ms latency · deploy Vercel + Supabase SG',
-    thumb: 'asset/images/nld-wms.svg',
+    thumb: 'asset/images/nld-wms.jpg',
     desc: 'Sistem Manajemen Pergudangan (WMS) tingkat enterprise untuk 2 Pusat Distribusi (DC Pulogadung & DC MM2100 Cikarang) di industri FMCG. Dibangun mandiri end-to-end dengan 18 modul operasional, inventory ledger ACID, algoritma FEFO multi-batch, denah gudang 2D interaktif, barcode scanner kamera browser, dan 234 tes Vitest lulus 100%.',
     github: 'https://github.com/jhoiwada',
     demo: 'https://wms-nusantara.vercel.app/',
